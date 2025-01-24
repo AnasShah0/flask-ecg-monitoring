@@ -1,0 +1,356 @@
+body {
+    display: flex;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: #000000 !important;  /* Force background to stay black */
+}
+
+.main-content {
+    flex: 1;
+    background-color: transparent !important;  /* Make sure no background is applied to main content */
+}
+
+
+.sidebar {
+    width: 250px;
+   
+    background: #8a8a8a;  /* Gradient background */
+    padding: 20px;
+    height: 100vh;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    transition: width 0.3s ease-in-out;
+}
+
+.sidebar:hover {
+    width: 270px;
+    box-shadow: 4px 0 10px rgba(240, 237, 237, 0.678);
+}
+
+.sidebar h2 {
+    color: #ffffff;  /* Bright color for headings */
+    font-size: 1.6em;  /* Larger font size */
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);  /* More contrast in the border */
+    padding-bottom: 12px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-transform: uppercase;  /* Uppercase for a modern look */
+    letter-spacing: 1px;  /* Spacing between letters */
+}
+
+.sidebar p {
+    font-size: 1.1em;  /* Slightly larger font size */
+    color: #e0e0e0;  /* Softer color for paragraph text */
+    line-height: 1.8;  /* Increased line spacing for readability */
+    margin-bottom: 15px;  /* More space between paragraphs */
+}
+
+/* Hover effect for the sidebar */
+.sidebar p:hover {
+    color: #ffcc00;  /* Changes color on hover */
+    transition: color 0.3s ease;
+}
+
+.sidebar button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #ff4081;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: auto;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.sidebar button:hover {
+    background-color: #ff79b0;
+}
+
+.main-content h1 {
+    font-size: 2.5rem;          /* Large font size for emphasis */
+    font-weight: bold;          /* Bold text */
+    color: #ffffff;                /* Dark gray color for readability */
+    margin-bottom: 20px;        /* Space below the heading */
+    text-align: center;         /* Center the heading */
+    text-transform: uppercase;  /* Capitalize the text */
+    letter-spacing: 2px;        /* Space between letters for a modern look */
+    border-bottom: 2px solid #eaeaea;  /* Optional underline effect */
+    padding-bottom: 10px;       /* Padding to add space between text and underline */
+}
+
+
+
+/* Recommendation Box Styling */
+.recommendation-box {
+    position: absolute;  /* Set absolute position to control placement */
+    top: 130px;          /* Set y-position (from the top) */
+    left: 1300px;          /* Set x-position (from the left) */
+    width: 300px;        /* Set width */
+    height: 140px;       /* Set height */
+    background: linear-gradient(135deg, #ececec, #161616);  /* Gradient background */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+.recommendation-box h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    position: relative;  /* or absolute depending on your layout */
+    top: -5px;           /* Adjust Y position */
+    left: 20px;
+    color:black;
+}
+
+
+.recommendation-box p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    
+}
+
+/* Hover effect */
+.recommendation-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+/* Prediction Box Styling - similar to Recommendation */
+.prediction-box {
+    position: absolute;  /* Set absolute position to control placement */
+    top: 350px;          /* Adjust y-position */
+    left: 1300px;        /* Adjust x-position */
+    width: 300px;        /* Set width */
+    height: 100px;       /* Set height */
+    background: linear-gradient(135deg, #dda2a2, #ec6363);  /* Darker Gradient background for prediction */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+.prediction-box h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    position: relative;  /* or absolute depending on your layout */
+    top: -5px;           /* Adjust Y position */
+    left: 20px;
+    color:black;
+}
+
+.prediction-box p {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color:rgb(255, 238, 0);
+}
+
+/* Hover effect for Prediction Box */
+.prediction-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+/* Forecasting Box Styling - similar to Prediction and Recommendation */
+.forecasting-box {
+    position: absolute;  /* Set absolute position to control placement */
+    top: 550px;          /* Adjust y-position */
+    left: 1300px;        /* Adjust x-position */
+    width: 300px;        /* Set width */
+    height: 100px;       /* Set height */
+    background: linear-gradient(135deg, #dafae4, #047229);  /* Gradient background for forecasting */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+.forecasting-box h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    position: relative;  /* or absolute depending on your layout */
+    top: -5px;           /* Adjust Y position */
+    left: 20px;
+    color:black;
+}
+
+.forecasting-box p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Hover effect for Forecasting Box */
+.forecasting-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+/* Styling the logo in the Forecasting box */
+.logo {
+    position: relative;
+    top: 0px; /* Adjust the y-position */
+    left: -260px; /* Adjust the x-position */
+    width: 25px; /* Set width */
+    height: 25px; /* Set height */
+    margin-left: 10px; /* Space between the text and the logo */
+}
+.logo2 {
+    position: relative;
+    top: 0px; /* Adjust the y-position */
+    left: -180px; /* Adjust the x-position */
+    width: 25px; /* Set width */
+    height: 25px; /* Set height */
+    margin-left: 10px; /* Space between the text and the logo */
+}
+.logo3 {
+    position: relative;
+    top: 0px; /* Adjust the y-position */
+    left: -160px; /* Adjust the x-position */
+    width: 25px; /* Set width */
+    height: 25px; /* Set height */
+    margin-left: 10px; /* Space between the text and the logo */
+}
+/* Forecasting Box Styling - similar to Prediction and Recommendation */
+.forecasting-boxnormal {
+    position: absolute;  /* Set absolute position to control placement */
+    top: 300px;          /* Adjust y-position */
+    left: 10px;        /* Adjust x-position */
+    width: 170px;        /* Set width */
+    height: 40px;      /* Set height */
+    background: #5f5f5f;   /* Gradient background for forecasting */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+.forecasting-boxnormal h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    position: relative;  /* or absolute depending on your layout */
+    top: -5px;           /* Adjust Y position */
+    left: 20px;
+    color:rgb(0, 0, 0);
+}
+
+.forecasting-boxnormal p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color:rgb(255, 0, 0);
+    position: relative; 
+    top: -20px; 
+    left: 100px;
+}
+
+/* Hover effect for Forecasting Box */
+.forecasting-boxnormal:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+/* Forecasting Box Styling - similar to Prediction and Recommendation */
+.forecasting-boxventricular {
+    position: absolute;  /* Set absolute position to control placement */
+    top: 400px;          /* Adjust y-position */
+    left: 10px;        /* Adjust x-position */
+    width: 170px;        /* Set width */
+    height: 40px;      /* Set height */
+    background: #5f5f5f;   /* Gradient background for forecasting */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    
+}
+
+.forecasting-boxventricular h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    position: relative;  /* or absolute depending on your layout */
+    top: -5px;           /* Adjust Y position */
+    left: 20px;
+    color:rgb(0, 0, 0);
+}
+
+.forecasting-boxventricular p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color:rgb(248, 0, 0);
+    position: relative; 
+    top: -15px; 
+    left: 100px;
+}
+
+/* Hover effect for Forecasting Box */
+.forecasting-boxventricular:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+/* Forecasting Box Styling - similar to Prediction and Recommendation */
+.forecasting-boxarrhythmia {
+    position: absolute;  /* Set absolute position to control placement */
+    top: 500px;          /* Adjust y-position */
+    left: 10px;        /* Adjust x-position */
+    width: 170px;        /* Set width */
+    height: 40px;       /* Set height */
+    background: #1a1818;  /* Gradient background for forecasting */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    color: #121212;
+}
+
+.forecasting-boxarrhythmia h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    position: relative;  /* or absolute depending on your layout */
+    top: -5px;           /* Adjust Y position */
+    left: 20px;
+    color:rgb(0, 0, 0);
+}
+
+.forecasting-boxarrhythmia p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color:rgb(245, 0, 0);
+    position: relative; 
+    top: -15px; 
+    left: 100px;
+}
+
+/* Hover effect for Forecasting Box */
+.forecasting-boxarrhythmia:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+/* Styling the logo in the Forecasting box */
+.logo_2 {
+    position: relative;
+    top: -2px;  /* Adjust the y-position */
+    left: -125px; /* Adjust the x-position */
+    width: 20px; /* Set width */
+    height: 22px; /* Set height */
+    margin-left: 10px; /* Space between the text and the logo */
+}
+.logo2_2 {
+    position: relative;
+    top: -2px; /* Adjust the y-position */
+    left: -170px; /* Adjust the x-position */
+    width: 20px; /* Set width */
+    height: 20px; /* Set height */
+    margin-left: 10px; /* Space between the text and the logo */
+}
+.logo3_2 {
+    position: relative;
+    top: -2px; /* Adjust the y-position */
+    left: -170px; /* Adjust the x-position */
+    width: 20px; /* Set width */
+    height: 20px; /* Set height */
+    margin-left: 10px; /* Space between the text and the logo */
+}
