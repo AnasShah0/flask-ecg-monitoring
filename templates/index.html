@@ -130,7 +130,7 @@
             }
 
             // Check for Arrhythmia or Ventricular predictions and play the alarm for 2 seconds
-            if (received.prediction === 'Arrhythmia' || received.prediction === 'Ventricular') {
+            if (/Arrhythmia|Ventricular/.test(received.prediction)) {
                 var alarmSound = document.getElementById('alarm-sound');
                 alarmSound.play().catch(function(error) {
                     console.error('Audio playback failed:', error);
